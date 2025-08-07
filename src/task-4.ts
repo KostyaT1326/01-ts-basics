@@ -4,10 +4,10 @@ interface UserInfo {
     email?: string;
 }
 function printUserInfo(user: UserInfo): void {
-    console.log("Name:", name);
-    console.log("Age:", age);
-    if (email) {
-    console.log("Email:", email);
+    console.log("Name:", user.name);
+    console.log("Age:", user.age);
+    if (user.email) {
+    console.log("Email:", user.email);
     }
 }
 

@@ -5,14 +5,11 @@ interface Product {
     description?: string;
 }
 
-const products: Product[] = [
+const product: Product = 
   {
     id: 1,
     title: "Tablet",
     description: "Compact and fast",
-  },
-];
+  };
 
-products.forEach((product) => {
-  console.log(`Product: ${JSON.stringify(product)}`);
-});
+console.log(`Product: ${JSON.stringify(product)}`);
